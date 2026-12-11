@@ -71,10 +71,12 @@ The program asks the user to type a word, then translates it using these rules:
 - Works with uppercase and lowercase letters
 - Press `Enter` to try again, type `n` to stop
 
-## How to run
 
-```bash
-python pig_latin.py
+
+
+
+
+
 
 
 **dice_rolling_simulator.py**
@@ -98,7 +100,4 @@ The game allows a maximum of 7 rolls.
 - Counts the total number of rolls
 - Lets the user quit early with `q`
 
-## How to run
 
-```bash
-python dice_rolling_simulator.py
