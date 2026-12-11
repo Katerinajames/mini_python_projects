@@ -77,4 +77,28 @@ The program asks the user to type a word, then translates it using these rules:
 python pig_latin.py
 
 
+**dice_rolling_simulator.py**
 
+This is a roll dice simulation implemented with Python.
+
+## How it works
+
+The program simulates rolling two 6-sided dice.
+
+- Press `Enter` to roll the dice
+- Type `q` to quit the game
+- Any other input shows `Invalid input`
+
+The game allows a maximum of 7 rolls.
+
+## Features
+
+- Rolls two dice with random numbers from 1 to 6
+- Shows the result of each roll
+- Counts the total number of rolls
+- Lets the user quit early with `q`
+
+## How to run
+
+```bash
+python dice_rolling_simulator.py
