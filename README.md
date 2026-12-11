@@ -31,6 +31,7 @@ Where:
 - Shows the result with 2 decimal places
 
 **dark_outside.py**
+
   This is a simple Python program which prompts users to answer if it is dark outside.
  ## How it works
 
