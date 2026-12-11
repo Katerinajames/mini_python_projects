@@ -42,3 +42,39 @@ The program asks:
   `ZZZZZZ 😴 good night`
 - Otherwise, it prints:
   `Okay, still party time! 🎉`
+
+
+# pig_latin.py
+
+A simple Python program that translates English words into Pig Latin.
+
+## How it works
+
+The program asks the user to type a word, then translates it using these rules:
+
+1. **If the word starts with a vowel** (a, e, i, o, u, y):
+   Add `way` to the end.
+   - `apple` -> `appleway`
+
+2. **If the word starts with a consonant:**
+   Move all the letters before the first vowel to the end, then add `ay`.
+   - `hello` -> `ellohay`
+   - `school` -> `oolschay`
+
+3. **If the word has no vowels:**
+   Add `ay` to the end.
+
+## Features
+
+- Keeps asking for new words until you stop
+- Does not accept an empty word
+- Works with uppercase and lowercase letters
+- Press `Enter` to try again, type `n` to stop
+
+## How to run
+
+```bash
+python pig_latin.py
+
+
+
