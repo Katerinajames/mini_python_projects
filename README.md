@@ -30,3 +30,14 @@ Where:
 - Handles invalid input (e.g. text instead of a number)
 - Shows the result with 2 decimal places
 
+**dark_outside.py**
+  This is a simple Python program which prompts users to answer if it is dark outside.
+ ## How it works
+
+The program asks:
+> Is it dark outside? (y/n):
+
+- If the user answers `y`, `yes`, `yeah`, or `yep`, it prints:
+  `ZZZZZZ 😴 good night`
+- Otherwise, it prints:
+  `Okay, still party time! 🎉`
