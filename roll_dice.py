@@ -1,28 +1,28 @@
 
 import random
 
-times = 7  # The times we want our dices to roll
-n = 0  # Our counter
+times = 7
+n = 0
 
 def roll_dice():
-    d1 = random.randint(1, 6)
-    d2 = random.randint(1, 6)
-    return d1, d2
+    return random.randint(1, 6), random.randint(1, 6)
 
 print("----------------------------")
 print("Welcome to the Dice Rolling Simulator!")
 
 while n < times:
-    user_input = input("Press Enter to roll the dice or q to quit\n")
+    user_input = input("Press Enter to roll the dice or 'q' to quit\n").strip().lower()
 
     if user_input == "q":
-        print("Thanks for playing")
+        print("Thanks for playing!")
         break
-    elif user_input == '':
+    elif user_input == "":
         d1, d2 = roll_dice()
-        n = n + 1
-        print(f"The result of the {n} roll is {d1} {d2}")
+        n += 1
+        print(f"The result of the {n} roll is: {d1}  {d2}")
     else:
-        print("Invalid input")
+        print("Invalid input. Please press Enter or 'q'.")
 
-print(f"The total number of the rolls is {n}")
+print(f"The total number of rolls is {n}")
+
+
