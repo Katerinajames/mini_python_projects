@@ -67,32 +67,30 @@ The program asks the user to type a word, then translates it using these rules:
 - Press `Enter` to try again, type `n` to stop
 
 
+# Dice Rolling Simulator
 
-
-
-
-
-
-
-**dice_rolling_simulator.py**
-
-This is a roll dice simulation implemented with Python.
-
-## How it works
-
-The program simulates rolling two 6-sided dice.
-
-- Press `Enter` to roll the dice
-- Type `q` to quit the game
-- Any other input shows `Invalid input`
-
-The game allows a maximum of 7 rolls.
+A simple Python program that simulates rolling two six-sided dice.
 
 ## Features
 
-- Rolls two dice with random numbers from 1 to 6
+- Rolls two dice (1–6)
+- You can roll up to 7 times
+- Press **Enter** to roll
+- Type **q** to quit anytime
 - Shows the result of each roll
-- Counts the total number of rolls
-- Lets the user quit early with `q`
+- Displays the total number of rolls at the end
+
+## Requirements
+
+- Python 3.x
+
+No external libraries needed (uses only the built-in `random` module).
+
+
+
+
+
+
+
 
 
